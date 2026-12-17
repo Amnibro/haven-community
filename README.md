@@ -1,8 +1,8 @@
 # Haven Community Bots & Webhooks
 
-A community-maintained library of bots, webhooks, and integrations for [Haven](https://github.com/ancsemi/Haven) — the self-hosted private chat server.
+Browse bots and webhooks for [Haven](https://github.com/ancsemi/Haven) or contribute one of your own.
 
-These integrations are written and maintained by the Haven community. They are **not part of Haven itself** and are not reviewed or supported by the Haven maintainers beyond a basic sanity glance. Use them at your own discretion.
+Community authors maintain these integrations. Review the source and requested permissions before installation.
 
 If you've built something useful for Haven, please PR it in. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
@@ -18,7 +18,7 @@ If you've built something useful for Haven, please PR it in. See [`CONTRIBUTING.
 
 ### Webhooks
 
-_None yet — be the first to add one!_
+Contribute a webhook through the [submission guide](CONTRIBUTING.md).
 
 ---
 
